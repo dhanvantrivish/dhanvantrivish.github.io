@@ -1,0 +1,854 @@
+[
+  {
+    "id": 1,
+    "name": "Lareinalrn",
+    "category": "WooCommerce",
+    "technology": "WordPress, WooCommerce",
+    "description": "Lareinalrn is a WooCommerce project built with WordPress, WooCommerce.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://lareinalrn.com",
+    "featured": false
+  },
+  {
+    "id": 5,
+    "name": "Elioclothing",
+    "category": "WooCommerce",
+    "technology": "WordPress, WooCommerce",
+    "description": "Elioclothing is a WooCommerce project built with WordPress, WooCommerce.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://elioclothing.com",
+    "featured": false
+  },
+  {
+    "id": 6,
+    "name": "Interpret",
+    "category": "WooCommerce",
+    "technology": "WordPress, Divi + WooCommerce",
+    "description": "Interpret is a WooCommerce project built with WordPress, Divi + WooCommerce.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://interpret.la",
+    "featured": false
+  },
+  {
+    "id": 7,
+    "name": "Chronicpost",
+    "category": "WooCommerce",
+    "technology": "WordPress, Divi + WooCommerce",
+    "description": "Chronicpost is a WooCommerce project built with WordPress, Divi + WooCommerce.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://chronicpost.ca",
+    "featured": false
+  },
+  {
+    "id": 8,
+    "name": "Forebearpro",
+    "category": "Elementor",
+    "technology": "WordPress, Elementor",
+    "description": "Forebearpro is a Elementor project built with WordPress, Elementor.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://forebearpro.com",
+    "featured": false
+  },
+  {
+    "id": 9,
+    "name": "Marblepolishingexperts",
+    "category": "Elementor",
+    "technology": "WordPress, Elementor",
+    "description": "Marblepolishingexperts is a Elementor project built with WordPress, Elementor.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://marblepolishingexperts.com",
+    "featured": false
+  },
+  {
+    "id": 10,
+    "name": "Suntiresidence",
+    "category": "Elementor",
+    "technology": "WordPress, Elementor",
+    "description": "Suntiresidence is a Elementor project built with WordPress, Elementor.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://suntiresidence.com",
+    "featured": false
+  },
+  {
+    "id": 11,
+    "name": "Fedscape",
+    "category": "Elementor",
+    "technology": "WordPress, Elementor",
+    "description": "Fedscape is a Elementor project built with WordPress, Elementor.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://fedscape.net",
+    "featured": false
+  },
+  {
+    "id": 12,
+    "name": "Emergentventures",
+    "category": "Elementor",
+    "technology": "WordPress, Elementor",
+    "description": "Emergentventures is a Elementor project built with WordPress, Elementor.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://emergentventures.vc",
+    "featured": false
+  },
+  {
+    "id": 13,
+    "name": "Venvago",
+    "category": "Elementor",
+    "technology": "WordPress, Elementor",
+    "description": "Venvago is a Elementor project built with WordPress, Elementor.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://venvago.com",
+    "featured": false
+  },
+  {
+    "id": 14,
+    "name": "Comfortfunhouse",
+    "category": "Elementor",
+    "technology": "WordPress, Elementor",
+    "description": "Comfortfunhouse is a Elementor project built with WordPress, Elementor.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://comfortfunhouse.com",
+    "featured": false
+  },
+  {
+    "id": 15,
+    "name": "Oaktreedigital",
+    "category": "Elementor",
+    "technology": "WordPress, Elementor",
+    "description": "Oaktreedigital is a Elementor project built with WordPress, Elementor.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://oaktreedigital.com.au",
+    "featured": false
+  },
+  {
+    "id": 16,
+    "name": "Siminovitchprize",
+    "category": "Elementor",
+    "technology": "WordPress, Elementor",
+    "description": "Siminovitchprize is a Elementor project built with WordPress, Elementor.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://siminovitchprize.com",
+    "featured": false
+  },
+  {
+    "id": 17,
+    "name": "Myseumoftoronto",
+    "category": "Elementor",
+    "technology": "WordPress, Elementor",
+    "description": "Myseumoftoronto is a Elementor project built with WordPress, Elementor.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://www.myseumoftoronto.com",
+    "featured": false
+  },
+  {
+    "id": 18,
+    "name": "Carmenbravotarot",
+    "category": "Elementor",
+    "technology": "WordPress, Elementor",
+    "description": "Carmenbravotarot is a Elementor project built with WordPress, Elementor.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://carmenbravotarot.com",
+    "featured": false
+  },
+  {
+    "id": 19,
+    "name": "Tapspublichouse",
+    "category": "Elementor",
+    "technology": "WordPress, Elementor",
+    "description": "Tapspublichouse is a Elementor project built with WordPress, Elementor.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://tapspublichouse.ca",
+    "featured": false
+  },
+  {
+    "id": 20,
+    "name": "Plusrender",
+    "category": "Elementor",
+    "technology": "WordPress, Elementor",
+    "description": "Plusrender is a Elementor project built with WordPress, Elementor.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://plusrender.com",
+    "featured": false
+  },
+  {
+    "id": 21,
+    "name": "Drfredsinnovativesolutions",
+    "category": "Elementor",
+    "technology": "WordPress, Elementor",
+    "description": "Drfredsinnovativesolutions is a Elementor project built with WordPress, Elementor.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://drfredsinnovativesolutions.com",
+    "featured": false
+  },
+  {
+    "id": 22,
+    "name": "Thewellnesspodchiro",
+    "category": "Elementor",
+    "technology": "WordPress, Elementor",
+    "description": "Thewellnesspodchiro is a Elementor project built with WordPress, Elementor.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://thewellnesspodchiro.com.au",
+    "featured": false
+  },
+  {
+    "id": 23,
+    "name": "Stashpropertyrestoration",
+    "category": "Elementor",
+    "technology": "WordPress, Elementor",
+    "description": "Stashpropertyrestoration is a Elementor project built with WordPress, Elementor.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://stashpropertyrestoration.com",
+    "featured": false
+  },
+  {
+    "id": 24,
+    "name": "Fbllp",
+    "category": "Elementor",
+    "technology": "WordPress, Elementor",
+    "description": "Fbllp is a Elementor project built with WordPress, Elementor.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://fbllp.ca",
+    "featured": false
+  },
+  
+  {
+    "id": 25,
+    "name": "Portalrecruitments",
+    "category": "Elementor",
+    "technology": "WordPress, Elementor",
+    "description": "Portalrecruitments is a Elementor project built with WordPress, Elementor.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://www.portalrecruitments.com",
+    "featured": false
+  },
+  {
+    "id": 26,
+    "name": "Penniemathers",
+    "category": "Divi",
+    "technology": "WordPress, Divi",
+    "description": "Penniemathers is a Divi project built with WordPress, Divi.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://penniemathers.com",
+    "featured": false
+  },
+  {
+    "id": 27,
+    "name": "Mindbodyfhc",
+    "category": "Divi",
+    "technology": "WordPress, Divi",
+    "description": "Mindbodyfhc is a Divi project built with WordPress, Divi.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://mindbodyfhc.com",
+    "featured": false
+  },
+  {
+    "id": 28,
+    "name": "Fundación MTP",
+    "category": "Divi",
+    "technology": "WordPress, Divi",
+    "description": "Fundación MTP is a Divi project built with WordPress, Divi.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://fundacionmtp.org",
+    "featured": false
+  },
+
+  {
+    "id": 29,
+    "name": "Rajeunir",
+    "category": "Divi",
+    "technology": "WordPress, Divi",
+    "description": "Rajeunir is a Divi project built with WordPress, Divi.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://www.rajeunir.com.au",
+    "featured": false
+  },
+  {
+    "id": 30,
+    "name": "Aneetaparmar",
+    "category": "Divi",
+    "technology": "WordPress, Divi",
+    "description": "Aneetaparmar is a Divi project built with WordPress, Divi.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://aneetaparmar.com",
+    "featured": false
+  },
+  {
+    "id": 31,
+    "name": "Formahfranchise",
+    "category": "Divi",
+    "technology": "WordPress, Divi",
+    "description": "Formahfranchise is a Divi project built with WordPress, Divi.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://formahfranchise.com",
+    "featured": false
+  },
+  {
+    "id": 32,
+    "name": "Littleonephoto",
+    "category": "Divi",
+    "technology": "WordPress, Divi",
+    "description": "Littleonephoto is a Divi project built with WordPress, Divi.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://littleonephoto.com/",
+    "featured": false
+  },
+  {
+    "id": 33,
+    "name": "Pearlfleet",
+    "category": "Divi",
+    "technology": "WordPress, Divi",
+    "description": "Pearlfleet is a Divi project built with WordPress, Divi.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://pearlfleet.org/",
+    "featured": false
+  },
+  {
+    "id": 34,
+    "name": "Intimahc",
+    "category": "Divi",
+    "technology": "WordPress, Divi",
+    "description": "Intimahc is a Divi project built with WordPress, Divi.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://intimahc.com",
+    "featured": false
+  },
+  {
+    "id": 35,
+    "name": "Mindhack",
+    "category": "Divi",
+    "technology": "WordPress, Divi",
+    "description": "Mindhack is a Divi project built with WordPress, Divi.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://mindhack.es",
+    "featured": false
+  },
+  {
+    "id": 36,
+    "name": "Mbdci",
+    "category": "Divi",
+    "technology": "WordPress, Divi",
+    "description": "Mbdci is a Divi project built with WordPress, Divi.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://mbdci.ca",
+    "featured": false
+  },
+  {
+    "id": 37,
+    "name": "Eon Sea",
+    "category": "Divi",
+    "technology": "WordPress, Divi",
+    "description": "Eon Sea is a Divi project built with WordPress, Divi.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://eon-sea.com",
+    "featured": false
+  },
+  {
+    "id": 38,
+    "name": "Andrewcampian",
+    "category": "Divi",
+    "technology": "WordPress, Divi",
+    "description": "Andrewcampian is a Divi project built with WordPress, Divi.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://andrewcampian.com",
+    "featured": false
+  },
+  {
+    "id": 39,
+    "name": "Sheasellsboutique",
+    "category": "Divi",
+    "technology": "WordPress, Divi",
+    "description": "Sheasellsboutique is a Divi project built with WordPress, Divi.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://sheasellsboutique.com",
+    "featured": false
+  },
+  {
+    "id": 40,
+    "name": "Portalnet",
+    "category": "Divi",
+    "technology": "WordPress, Divi",
+    "description": "Portalnet is a Divi project built with WordPress, Divi.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://portalnet.agency",
+    "featured": false
+  },
+  {
+    "id": 41,
+    "name": "Kimmemyles",
+    "category": "Divi",
+    "technology": "WordPress, Divi",
+    "description": "Kimmemyles is a Divi project built with WordPress, Divi.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://kimmemyles.com",
+    "featured": false
+  },
+  {
+    "id": 42,
+    "name": "Studeohq",
+    "category": "Divi",
+    "technology": "WordPress, Divi",
+    "description": "Studeohq is a Divi project built with WordPress, Divi.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://studeohq.com",
+    "featured": false
+  },
+  {
+    "id": 43,
+    "name": "Reedchildcarecenter",
+    "category": "Divi",
+    "technology": "WordPress, Divi",
+    "description": "Reedchildcarecenter is a Divi project built with WordPress, Divi.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://reedchildcarecenter.com",
+    "featured": false
+  },
+  {
+    "id": 44,
+    "name": "Evergenius",
+    "category": "Divi",
+    "technology": "WordPress, Divi",
+    "description": "Evergenius is a Divi project built with WordPress, Divi.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://evergenius.com",
+    "featured": false
+  },
+  {
+    "id": 45,
+    "name": "Robran",
+    "category": "Divi",
+    "technology": "WordPress, Divi",
+    "description": "Robran is a Divi project built with WordPress, Divi.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://www.robran.com.au",
+    "featured": false
+  },
+  {
+    "id": 46,
+    "name": "Mayaamar",
+    "category": "Divi",
+    "technology": "WordPress, Divi",
+    "description": "Mayaamar is a Divi project built with WordPress, Divi.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://mayaamar.com",
+    "featured": false
+  },
+  {
+    "id": 47,
+    "name": "Learnthaistyle",
+    "category": "Divi",
+    "technology": "WordPress, Divi, WP-Client",
+    "description": "Learnthaistyle is a Divi project built with WordPress, Divi, WP-Client.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://learnthaistyle.com",
+    "featured": false
+  },
+  {
+    "id": 48,
+    "name": "Ropstam",
+    "category": "Divi",
+    "technology": "WordPress, Divi",
+    "description": "Ropstam is a Divi project built with WordPress, Divi.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://www.ropstam.com",
+    "featured": false
+  },
+  {
+    "id": 49,
+    "name": "Kolleno",
+    "category": "Custom",
+    "technology": "Custom SCSS + ACF",
+    "description": "Kolleno is a Custom project built with Custom SCSS + ACF.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://www.kolleno.com",
+    "featured": false
+  },
+  {
+    "id": 50,
+    "name": "Kimmemyles",
+    "category": "Custom",
+    "technology": "Custom Build",
+    "description": "Kimmemyles is a Custom project built with Custom Build.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://kimmemyles.com",
+    "featured": false
+  },
+  {
+    "id": 51,
+    "name": "Greyeagleresortandcasino",
+    "category": "Custom",
+    "technology": "Custom Build",
+    "description": "Greyeagleresortandcasino is a Custom project built with Custom Build.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://www.greyeagleresortandcasino.ca",
+    "featured": false
+  },
+  {
+    "id": 52,
+    "name": "Jsleeve",
+    "category": "Shopify",
+    "technology": "Shopify",
+    "description": "Jsleeve is a Shopify project built with Shopify.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://www.jsleeve.com",
+    "featured": false
+  },
+  {
+    "id": 53,
+    "name": "Olliequinn",
+    "category": "Shopify",
+    "technology": "Shopify",
+    "description": "Olliequinn is a Shopify project built with Shopify.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://www.olliequinn.ca",
+    "featured": false
+  },
+  {
+    "id": 54,
+    "name": "Celco",
+    "category": "Shopify",
+    "technology": "Shopify",
+    "description": "Celco is a Shopify project built with Shopify.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://www.celco.ca",
+    "featured": false
+  },
+  {
+    "id": 55,
+    "name": "Sakercanine",
+    "category": "Shopify",
+    "technology": "Shopify",
+    "description": "Sakercanine is a Shopify project built with Shopify.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://sakercanine.com",
+    "featured": false
+  },
+  {
+    "id": 56,
+    "name": "Tshirtkings247",
+    "category": "Shopify",
+    "technology": "Shopify",
+    "description": "Tshirtkings247 is a Shopify project built with Shopify.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://tshirtkings247.com",
+    "featured": false
+  },
+  {
+    "id": 57,
+    "name": "Store",
+    "category": "Shopify",
+    "technology": "Shopify",
+    "description": "Store is a Shopify project built with Shopify.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://store.cultofmac.com",
+    "featured": false
+  },
+  {
+    "id": 58,
+    "name": "Jenniferjoanskin",
+    "category": "Shopify",
+    "technology": "Shopify",
+    "description": "Jenniferjoanskin is a Shopify project built with Shopify.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://jenniferjoanskin.com",
+    "featured": false
+  },
+  {
+    "id": 59,
+    "name": "Polyclinicplasticsurgery",
+    "category": "Healthcare",
+    "technology": "WordPress",
+    "description": "Polyclinicplasticsurgery is a Healthcare project built with WordPress.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://polyclinicplasticsurgery.com",
+    "featured": false
+  },
+  {
+    "id": 60,
+    "name": "Vitalitynychealth",
+    "category": "Healthcare",
+    "technology": "WordPress",
+    "description": "Vitalitynychealth is a Healthcare project built with WordPress.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://vitalitynychealth.com",
+    "featured": false
+  },
+  {
+    "id": 61,
+    "name": "350",
+    "category": "Non-Profit",
+    "technology": "Custom Build",
+    "description": "350 is a Non-Profit project built with Custom Build.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://350.org",
+    "featured": false
+  },
+  {
+    "id": 62,
+    "name": "Iss Foundation",
+    "category": "Non-Profit",
+    "technology": "Custom Build",
+    "description": "Iss Foundation is a Non-Profit project built with Custom Build.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://iss-foundation.org",
+    "featured": false
+  },
+  {
+    "id": 63,
+    "name": "Mcsuk",
+    "category": "Non-Profit",
+    "technology": "Custom Build",
+    "description": "Mcsuk is a Non-Profit project built with Custom Build.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://www.mcsuk.org",
+    "featured": false
+  },
+  {
+    "id": 64,
+    "name": "Awg",
+    "category": "Non-Profit",
+    "technology": "WordPress, Divi",
+    "description": "Awg is a Non-Profit project built with WordPress, Divi.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://awg.org",
+    "featured": false
+  },
+  {
+    "id": 65,
+    "name": "416Forsale",
+    "category": "Divi",
+    "technology": "WordPress, Divi",
+    "description": "416Forsale is a Divi project built with WordPress, Divi.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://416forsale.com",
+    "featured": false
+  },
+  {
+    "id": 66,
+    "name": "Priceswine",
+    "category": "Divi",
+    "technology": "WordPress, Divi",
+    "description": "Priceswine is a Divi, WooCommerce project built with WordPress, Divi.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://priceswine.com/",
+    "featured": false
+  },
+  {
+    "id": 67,
+    "name": "Torontodowntowncondos",
+    "category": "Real Estate",
+    "technology": "WordPress",
+    "description": "Torontodowntowncondos is a Real Estate project built with WordPress.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://torontodowntowncondos.com",
+    "featured": false
+  },
+  {
+    "id": 68,
+    "name": "Michaelcarrhomes",
+    "category": "Real Estate",
+    "technology": "WordPress",
+    "description": "Michaelcarrhomes is a Real Estate project built with WordPress.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://michaelcarrhomes.ca",
+    "featured": false
+  },
+  {
+    "id": 69,
+    "name": "Realestatewithdavid",
+    "category": "Real Estate",
+    "technology": "WordPress",
+    "description": "Realestatewithdavid is a Real Estate project built with WordPress.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://realestatewithdavid.com",
+    "featured": false
+  },
+  {
+    "id": 70,
+    "name": "Yorkvillevillage",
+    "category": "Brand",
+    "technology": "Custom / Enterprise CMS",
+    "description": "Yorkvillevillage is a Brand project built with Custom / Enterprise CMS.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://yorkvillevillage.com",
+    "featured": false
+  },
+  {
+    "id": 71,
+    "name": "Canada",
+    "category": "Brand",
+    "technology": "Custom / Enterprise CMS",
+    "description": "Canada is a Brand project built with Custom / Enterprise CMS.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://canada.com",
+    "featured": false
+  },
+  {
+    "id": 72,
+    "name": "Driving",
+    "category": "Brand",
+    "technology": "Custom / Enterprise CMS",
+    "description": "Driving is a Brand project built with Custom / Enterprise CMS.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://driving.ca",
+    "featured": false
+  },
+  {
+    "id": 73,
+    "name": "Torontosun",
+    "category": "Brand",
+    "technology": "Custom / Enterprise CMS",
+    "description": "Torontosun is a Brand project built with Custom / Enterprise CMS.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://torontosun.com",
+    "featured": false
+  },
+  {
+    "id": 74,
+    "name": "Nationalpost",
+    "category": "Brand",
+    "technology": "Custom / Enterprise CMS",
+    "description": "Nationalpost is a Brand project built with Custom / Enterprise CMS.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://nationalpost.com",
+    "featured": false
+  },
+  {
+    "id": 75,
+    "name": "Business",
+    "category": "Brand",
+    "technology": "Custom / Enterprise CMS",
+    "description": "Business is a Brand project built with Custom / Enterprise CMS.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://business.financialpost.com",
+    "featured": false
+  },
+  {
+    "id": 76,
+    "name": "Ottawacitizen",
+    "category": "Brand",
+    "technology": "Custom / Enterprise CMS",
+    "description": "Ottawacitizen is a Brand project built with Custom / Enterprise CMS.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://ottawacitizen.com",
+    "featured": false
+  },
+  {
+    "id": 77,
+    "name": "Matthiggins",
+    "category": "Brand",
+    "technology": "Custom",
+    "description": "Matthiggins is a Brand project built with Custom.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://matthiggins.com",
+    "featured": false
+  },
+  {
+    "id": 78,
+    "name": "Scholastic",
+    "category": "Custom",
+    "technology": "HTML5, Angular",
+    "description": "Scholastic is a Custom project built with HTML5, Angular.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://www.scholastic.com/education/ookaisland",
+    "featured": false
+  },
+  {
+    "id": 79,
+    "name": "Nespresso",
+    "category": "Brand",
+    "technology": "Custom / Enterprise CMS",
+    "description": "Nespresso is a Brand project built with Custom / Enterprise CMS.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://www.nespresso.com/ca/en",
+    "featured": false
+  },
+  {
+    "id": 80,
+    "name": "Blackdiamond",
+    "category": "Brand",
+    "technology": "Custom / Enterprise CMS",
+    "description": "Blackdiamond is a Brand project built with Custom / Enterprise CMS.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://www.blackdiamond.ca",
+    "featured": false
+  },
+  {
+    "id": 81,
+    "name": "Pacificwineandspirits",
+    "category": "Brand",
+    "technology": "Custom / Enterprise CMS",
+    "description": "Pacificwineandspirits is a Brand project built with Custom / Enterprise CMS.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://pacificwineandspirits.com",
+    "featured": false
+  },
+  {
+    "id": 82,
+    "name": "Globeandmailyounglions",
+    "category": "Brand",
+    "technology": "Custom / Enterprise CMS",
+    "description": "Globeandmailyounglions is a Brand project built with Custom / Enterprise CMS.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://globeandmailyounglions.ca",
+    "featured": false
+  },
+  {
+    "id": 83,
+    "name": "Vaperhino",
+    "category": "Other",
+    "technology": "WordPress",
+    "description": "Vaperhino is a Other project built with WordPress.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://www.vaperhino.com",
+    "featured": false
+  },
+  {
+    "id": 84,
+    "name": "Crowdiate",
+    "category": "Custom",
+    "technology": "WordPress, Salient + Gravity Forms",
+    "description": "Crowdiate is a Custom project built with WordPress, Salient + Gravity Forms.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://crowdiate.com",
+    "featured": false
+  },
+  {
+    "id": 85,
+    "name": "Hillbarkhotel",
+    "category": "Other",
+    "technology": "WordPress",
+    "description": "Hillbarkhotel is a Other project built with WordPress.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://www.hillbarkhotel.co.uk",
+    "featured": false
+  },
+  {
+    "id": 86,
+    "name": "Canarbweek",
+    "category": "Custom",
+    "technology": "WordPress, X Theme",
+    "description": "Canarbweek is a Custom project built with WordPress, X Theme.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://canarbweek.org",
+    "featured": false
+  },
+  {
+    "id": 87,
+    "name": "Trueconnectloan",
+    "category": "Avada",
+    "technology": "WordPress, Avada",
+    "description": "Trueconnectloan is a Avada project built with WordPress, Avada.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://trueconnectloan.com",
+    "featured": false
+  },
+  {
+    "id": 88,
+    "name": "Epicworkepiclife",
+    "category": "Avada",
+    "technology": "WordPress, Avada",
+    "description": "Epicworkepiclife is a Avada project built with WordPress, Avada.",
+    "image": "assets/images/no-image.jpg",
+    "url": "https://epicworkepiclife.com",
+    "featured": false
+  }
+]
