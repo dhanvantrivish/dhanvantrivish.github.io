@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dhanvantri Vishwakarma | Senior WordPress Developer</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+    
+<body>
+
+    <header class="header">
+
+        <div class="container">
+            
+            
+<nav class="navbar">
+
+    <div class="logo">D</div>
+
+    <ul class="nav-links">
+
+        <li><a href="#home">Home</a></li>
+
+        <li><a href="#about">About</a></li>
+
+        <li><a href="#skills">Skills</a></li>
+
+        <li><a href="#experience">Experience</a></li>
+
+        <li><a href="#portfolio">Portfolio</a></li>
+
+        <li><a href="#services">Services</a></li>
+
+        <li><a href="#contact">Contact</a></li>
+
+    </ul>
+
+<div class="menu-toggle" id="menuToggle">
+  <span></span>
+  <span></span>
+  <span></span>
+</div>
+
+</nav>
+  
+        </div>
+
+    </header>
+
+<section id="home" class="hero">
+
+    <div class="container hero-content">
+
+        <div class="hero-text">
+
+            <h4>Available for the next opportunity</h4>
+
+            <h1>Dhanvantri Vishwakarma</h1>
+
+            <h2>Senior WordPress Developer</h2>
+
+            <p>
+                8+ Years of Experience • 400+ Websites Delivered •
+                WooCommerce • Custom Plugin Development • REST APIs • PHP • AI-Powered Development
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="assets/Dhanvantri_Vishwakarma_Resume.pdf" class="btn" target="_blank">
+                    Download Resume
+                </a>
+
+                <a href="#portfolio" class="btn btn-outline">
+                    View Projects
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img src="assets/images/dv.png" alt="Dhanvantri Vishwakarma">
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="about" class="about">
+
+    <div class="container">
+
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about-content">
+
+            <div class="about-text">
+
+                <p>
+                    I am a Senior WordPress Developer with over 8 years of
+                    professional experience in developing high-performance
+                    WordPress websites, WooCommerce stores, and custom plugins.
+
+                    I have successfully delivered 400+ websites for clients
+                    across Healthcare, Finance, E-Commerce, Education, and 
+                    Corporate sectors.
+
+                    My expertise includes PHP, JavaScript, REST APIs,
+                    Elementor, Divi, ACF, WP Bakery and performance optimization.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>    
+
+<section id="ai-skills" class="ai-skills">
+    <div class="container">
+        <h2 class="section-title">AI Skills & Productivity</h2>
+        <p>
+            I actively use AI tools in my daily development workflow to improve
+            productivity, code quality, debugging, documentation, and rapid
+            problem-solving.
+        </p>
+        <div class="ai-skills-list">
+            <span class="ai-skill-tag">AI-Assisted Development (Daily Workflow)</span>
+            <span class="ai-skill-tag">Prompt Engineering</span>
+            <span class="ai-skill-tag">GitHub Copilot</span>
+            <span class="ai-skill-tag">ChatGPT</span>
+            <span class="ai-skill-tag">Claude</span>
+            <span class="ai-skill-tag">Google Gemini</span>
+            <span class="ai-skill-tag">AI-based Code Generation & Refactoring</span>
+            <span class="ai-skill-tag">AI-assisted Debugging & Documentation</span>
+            <span class="ai-skill-tag">REST API Development with AI Assistance</span>
+            <span class="ai-skill-tag">RAG (Retrieval-Augmented Generation) – Conceptual Knowledge</span>
+            <span class="ai-skill-tag">MCP (Model Context Protocol) – Conceptual Understanding</span>
+        </div>
+    </div>
+</section>
+    
+<section id="skills" class="skills">
+
+<div class="container">
+
+<h2 class="section-title">Skills</h2>
+
+<div class="skills-grid">
+
+<div class="skill-card">WordPress</div>
+
+<div class="skill-card">WooCommerce</div>
+
+<div class="skill-card">PHP</div>
+<div class="skill-card">MySQL</div>
+<div class="skill-card">JavaScript</div>
+<div class="skill-card">jQuery</div> 
+<div class="skill-card">Divi</div>
+<div class="skill-card">Elementor</div>
+<div class="skill-card">WP Bakery</div>
+<div class="skill-card">ACF</div>
+<div class="skill-card">Custom Plugin</div>
+<div class="skill-card">PSD/Figma to WP</div>
+<div class="skill-card">Git</div>
+<div class="skill-card">REST API</div>
+<div class="skill-card">cPanel & Hosting </div>
+<div class="skill-card">Core Web Vitals</div>
+ <div class="skill-card">WCAG Accessibility </div>
+
+
+
+</div>
+
+</div>
+
+</section>   
+
+
+<section id="portfolio"  class="portfolio">
+
+    <div class="container">
+        
+<h2 class="section-title">Projects</h2>
+
+
+        <div class="controls">
+
+             <select id="category">
+                <option value="All">All</option>
+                <option value="WooCommerce">WooCommerce</option>
+                <option value="Elementor">Elementor</option>
+                <option value="Divi">Divi</option>
+                <option value="Healthcare">Healthcare</option>
+                <option value="Shopify">Shopify</option>
+                <option value="Real Estate">Real Estate</option>
+                <option value="Brand">Brand</option>
+                <option value="Custom">Custom</option>
+                <option value="Other">Other</option>
+            </select>
+             <input type="text" id="search" placeholder="Search project...">
+        </div>
+
+        <!-- JavaScript यहाँ cards बनाएगी -->
+        <div id="projects"></div>
+
+    </div>
+
+</section>
+    
+
+<section id="experience" class="experience">
+
+    <div class="container">
+
+        <h2 class="section-title">Work Experience</h2>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+                <h3>Senior WordPress Developer</h3>
+                <h4>Krishaa Soft IT Solutions</h4>
+                <span>Oct 2022 – Present</span>
+                <p>Lead end-to-end WordPress development, building custom themes, plugins, and WooCommerce solutions. Optimize website performance, Core Web Vitals, security, website migrations, and AI-assisted development workflows to deliver scalable, high-quality web applications.
+                    
+                </p>
+            </div>
+
+            <div class="timeline-item">
+                <h3>WordPress Developer</h3>
+                <h4>Forebear Productions Pvt. Ltd.</h4>
+                <span>Sep 2017 – Aug 2022</span>
+                <p>
+                    Developed responsive WordPress websites using Elementor,
+                    Divi, ACF and Custom Themes.
+                </p>
+            </div>
+
+            <div class="timeline-item">
+                <h3>WordPress Developer</h3>
+                <h4>Covetus Technologies Pvt. Ltd.</h4>
+                <span>Jan 2016 – Aug 2017</span>
+                <p>
+                    Worked on HTML, CSS, Bootstrap, JavaScript,
+                    MySQL and WordPress Development.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>   
+
+ <section id="services" class="services">
+
+    <div class="container">
+
+        <h2 class="section-title">My Services</h2>
+
+        <div class="services-grid">
+
+            <div class="service-card">
+                <h3>WordPress Development</h3>
+                <p>Custom WordPress websites with clean, secure and scalable code.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>WooCommerce Development</h3>
+                <p>Professional eCommerce stores with payment gateways and custom checkout.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>Custom Plugin Development</h3>
+                <p>Build custom WordPress plugins based on business requirements.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>API Integration</h3>
+                <p>REST API, Payment API, CRM Integration and third-party services.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>Website Speed Optimization</h3>
+                <p>Improve Core Web Vitals, PageSpeed and overall performance.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>Bug Fixing & Maintenance</h3>
+                <p>Fix WordPress issues, malware cleanup and long-term maintenance.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>   
+
+<section class="technical-skills">
+
+    <div class="container">
+
+        <h2 class="section-title">Technical Skills</h2>
+
+        <div class="skill">
+
+            <div class="skill-title">
+                <span>WordPress</span>
+                <span>95%</span>
+            </div>
+
+            <div class="progress">
+                <div class="progress-bar wordpress"></div>
+            </div>
+
+        </div>
+
+        <div class="skill">
+
+            <div class="skill-title">
+                <span>WooCommerce</span>
+                <span>92%</span>
+            </div>
+
+            <div class="progress">
+                <div class="progress-bar woocommerce"></div>
+            </div>
+
+        </div>
+
+        <div class="skill">
+
+            <div class="skill-title">
+                <span>PHP</span>
+                <span>90%</span>
+            </div>
+
+            <div class="progress">
+                <div class="progress-bar php"></div>
+            </div>
+
+        </div>
+
+        <div class="skill">
+
+            <div class="skill-title">
+                <span>JavaScript</span>
+                <span>85%</span>
+            </div>
+
+            <div class="progress">
+                <div class="progress-bar js"></div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+    
+<section id="achievements" class="achievements">
+
+    <div class="container">
+
+        <h2 class="section-title">Achievements</h2>
+
+        <div class="achievement-grid">
+
+            <div class="achievement-card">
+                <i class="fas fa-globe"></i>
+                <h3>400+</h3>
+                <p>Websites Delivered</p>
+            </div>
+
+            <div class="achievement-card">
+                <i class="fas fa-user-friends"></i>
+                <h3>90%</h3>
+                <p>Client Satisfaction</p>
+            </div>
+
+            <div class="achievement-card">
+                <i class="fas fa-briefcase"></i>
+                <h3>8+</h3>
+                <p>Years Experience</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+    
+
+<section class="cta">
+
+    <div class="container">
+
+        <h2>Let's Build Something Amazing Together!</h2>
+
+        <p>
+            Looking for an experienced WordPress Developer?
+            Let's discuss your next project.
+        </p>
+
+        <div class="cta-buttons">
+
+            <a href="assets/Dhanvantri_Vishwakarma_Resume.pdf"
+               class="btn"
+               target="_blank">
+               Download Resume
+            </a>
+
+            <a href="#contact" class="btn btn-outline">
+               Contact Me
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+    
+
+ <section id="contact" class="contact">
+
+    <div class="container">
+
+        <h2 class="section-title">Contact Me</h2>
+
+        <div class="contact-box">
+
+            <h3>Dhanvantri Vishwakarma</h3>
+
+            <p>Email : d.vishwakar@rediffmail.com</p>
+            <p>Phone : +91-9074283341</p>
+            <a href="assets/Dhanvantri_Vishwakarma_Resume.pdf" class="btn" target="_blank">
+                Download Resume
+            </a>
+
+        </div>
+
+    </div>
+
+</section>  
+
+ <footer class="footer">
+
+    <div class="container">
+
+        <h2>Dhanvantri Vishwakarma</h2>
+
+        <p>Senior WordPress Developer | WooCommerce | Custom Plugin Developer</p>
+
+        <div class="social-links">
+
+            <a href="https://github.com/DvKrishaaSoft" target="_blank">GitHub</a>
+
+            <a href="https://www.linkedin.com/in/dhanvantri-webdev/" target="_blank">LinkedIn</a>
+
+            <a href="https://docs.google.com/spreadsheets/d/e/2PACX-1vR7c3I30esQBVY0vFOgwLAxZyKi2CSdeN3YuzLoB3ZpfjvGcp2kulcq3CLcxRJwf1tnecA8xPLaHAUq/pubhtml" target="_blank">Google Docs</a>
+            
+            <a href="mailto:d.vishwakar@rediffmail.com">Email</a>
+
+        </div>
+
+        <p class="copyright">
+            © 2026 Dhanvantri Vishwakarma. All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+<button id="backToTop" title="Go to top">
+    ↑
+</button>
+    
+<script src="script.js"></script>
+
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.querySelector('.nav-links');
+
+    menuToggle.addEventListener('click', function () {
+      menuToggle.classList.toggle('active');
+      navLinks.classList.toggle('active');
+    });
+
+    document.querySelectorAll('.nav-links a').forEach(function (link) {
+      link.addEventListener('click', function () {
+        menuToggle.classList.remove('active');
+        navLinks.classList.remove('active');
+      });
+    });
+  });
+</script>
+</body>
+</html>
