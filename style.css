@@ -90,7 +90,7 @@ nav, .navbar{
 } */
 a.logo-link {
     font-size: 26px;
-    border: 1px solid;
+    /* border: 1px solid; */
     border-radius: 60%;
     width: 48px;
     display: block;
