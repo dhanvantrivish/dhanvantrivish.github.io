@@ -164,15 +164,20 @@ nav, .navbar{
   font-size:16px;
 }
 
-.hero-image img{
-  width:340px;
-  border-radius:50%;
-  border:3px solid transparent;
-  background:
-    linear-gradient(var(--bg),var(--bg)) padding-box,
-    var(--gradient) border-box;
-  box-shadow:var(--shadow-glow);
-  animation:float 5s ease-in-out infinite;
+.hero-image img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid transparent;
+
+    background:
+        linear-gradient(var(--bg), var(--bg)) padding-box,
+        var(--gradient) border-box;
+
+    box-shadow: var(--shadow-glow);
+    animation: float 5s ease-in-out infinite;
+    display: block;
 }
 
 @keyframes float{
