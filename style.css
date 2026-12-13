@@ -82,11 +82,18 @@ nav, .navbar{
   -webkit-text-fill-color:transparent;
 }
 
-.logo{
+/* .logo{
   border: 1px solid;
     border-radius: 60%;
     width: 45px;
     height: 45px;
+} */
+a.logo-link {
+    font-size: 26px;
+    border: 1px solid;
+    border-radius: 60%;
+    width: 48px;
+    display: block;
 }
 
 .nav-links, nav ul{
